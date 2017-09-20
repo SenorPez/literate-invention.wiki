@@ -3,6 +3,7 @@ If you would like to help contribute data for the Project CARS 2 Static Data API
 Requirements:
 * You'll need a (free) GitHub account with a verified email address.
 * Where applicable, all data should be entered in SI (metric) units.
+* Please only include data directly from the game, either from the dedicated server or from on screen display.
 * If data is unknown:
     * For numeric fields, enter 0
     * For text fields, enter null
